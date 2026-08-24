@@ -1,0 +1,254 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="textBox2.Text" xml:space="preserve">
+    <value>              
+
+
+
+      Task Performed
+
+            *Add User
+            *View User
+            *Profile Management
+
+Admin is the role with the highest level of access.
+
+Admins can add content and access all items in the Admin Toolbar.
+
+This means that Admins can control settings like the design etc.
+
+They can add and delete other admin users, and can approve or deny edits made by user
+
+
+
+</value>
+  </data>
+  <data name="textBox3.Text" xml:space="preserve">
+    <value>
+
+     
+
+     Task Performed
+
+           *Add Customer
+           *View Sales Report
+           *Sell Medicine
+
+Admin is the role with the highest level of access.
+
+Admins can add content and access all items in the Admin Toolbar.
+
+This means that Admins can control settings like the design etc.
+
+They can add and delete other admin users, and can approve or deny edits made by user
+</value>
+  </data>
+  <data name="textBox5.Text" xml:space="preserve">
+    <value>
+
+
+
+        Task Performed
+
+             *Add Medicines
+             *View Medicines
+             *Medicine Management
+             *Sell Medicine
+
+Admin is the role with the highest level of access.
+
+Admins can add content and access all items in the Admin Toolbar.
+
+This means that Admins can control settings like the design etc.
+
+They can add and delete other admin users, and can approve or deny edits made by user
+</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAIB0AAAEAIAAcDwAAFgAAACgAAAAgAAAAOgAAAAEAIAAAAAAAgA4AABEXAAARFwAAAAAAAAAA
+        AAA4aAADOGgAADhoAAA4aAACOGgAADhoAAI4aAADOGgAADhoAAA4aAADOGgAADhoAAE4aAAEOGgAAjho
+        AAE4aAACOGgAAzhoAAA4aAABOGgAADhoAAA4aAAAOGgAAjhoAAA4aAABOGgAAzhoAAA4aAABOGgABDho
+        AAM4aAADOGgAADhoAI44aAA0OGgAFDhoAHQ4aABFOGgAgDhoAIc4aABoOGgAgzhoAI44aABhOGgAczho
+        AGs4aACQOGgAljhoAJI4aACJOGgAZDhoAIc4aABVOGgAkjhoAIE4aAB8OGgAZjhoAIU4aACLOGgAXzho
+        AHQ4aABuOGgApThoAJw4aAA1OGgAvjhoAMQ4aAChOGgAwDhoAMw4aADVOGgAqzhoANs4aADZOGgAsjho
+        ANo4aADJOGgApjhoAO04aADVOGgA7jhoAK44aADbOGgA2ThoALY4aADAOGgAXzhoAGw4aADeOGgA2Tho
+        AK04aADaOGgAyThoAKs4aADdOGgAnThoADI4aAB5OGgAyjhoANE4aADHOGgAnjhoAGg4aAChOGgApDho
+        AOI4aACNOGgAxDhoALo4aADNOGgA1DhoAHw4aAClOGgAoThoAK04aADiOGgAhzhoAKo4aACfOGgAaTho
+        AKo4aADiOGgAhjhoAMY4aAC7OGgAzzhoAM84aAC9OGgAhjhoACA4aABlOGgAYThoADM4aABFOGgAHTho
+        AEU4aAAxOGgAaDhoADM4aABMOGgAaThoAD83ZgBCN2MAJjZiACA3ZQBDN2QANDdmAGU3ZAAmOGcAIjho
+        AF84aAArOGgAMThoAGg4aAAwOGgATjhoAGg4aAA+OGgARzhoAGg4aABiOGgAADhoAAA4aAAAOGgAADho
+        AAA4aAAAOGgAADhoAAA4aAAAOGgAADhoAAA4aAAALT0AAFPOmxZRx48iUcePIlLKlCFSyZIiU8+bIFHI
+        kBxp//8COGkBADhoAAA4aAAAOGgAADhoAAA4aAAAOGgAADhoAAA4aAAAOGgAADhoAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABQwohFUMKIzFDCiM5QwojOUMKIzlDC
+        iM5QwojOUMKI0VDCiGlQwogBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFDCiIdQwoiqUMKIKlDC
+        iCpQwogqUMKIKlDCiCpQwoiEUMKIslDCiAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUMKIiVDC
+        iJRQwogAUMKIAFDCiABQwogAUMKIAFDCiGZQwoiyUMKIBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AABQwoiJUMKIlQAAAAAAAAAAAAAAAAAAAABQwogAUMKIZ1DCiLJQwogEAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAUMKIAFDCiIlQwoiWAAAAAAAAAAAAAAAAAAAAAFDCiABQwohuUMKIsFDCiAMAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAFDCiABQwogAUMKIhVDCiHlQwogAUMKIAFDCiABQwogAUMKICVDCiK1QwoiRU86aADho
+        AAA4aAAAOGgAADhoAAA4aAAAOGgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAUMKIAFDCiABQwogAUMKIAFDCiABQwogvUMKIG1DCiAhQwogOUMKIHFDCiEBQwoicUMKI7VHG
+        jkI5awUAOGgAAThoAAE4aAABOGgAAThoAAA4aAAAOGgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAFDCiABQwogAUMKIBFDCiCpQwohfUMKIilDCiKBQwoivUMKIvFDCiMpQwojdUMKI9FDC
+        iP9QwoisO3IRSzhoAJc4aACjOGgAozhoAKM4aACjOGgAoThoAFQ4aAABAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAABQwogAUMKIAFDCiDFQwoieUMKI5VDCiP5Qwoj/UMKI/1DCiP9Qwoj/UMKI/1DC
+        iP9Qwoj/UMOK4kSWRWs4ZwDfOGgA/zhoAP84aAD/OGgA/zhoAP84aAD/OGgAujhoAAcAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAUMKIAFDCiAFQwohWUMKI31DCiP9Qwoj/UMKI/1DCiP1Qwoj8UMKI/lDC
+        iP9Qwoj/UMKI/1DCifdOunx3OGcBqzhoAP84aAD/OGgA/zhoAP84aAD/OGgA/zhoAP84aAC8OGgACAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABQwogAUMKIRlDCiOhQwoj/UMKI/FDCiOdQwojaUMKI4FDC
+        iO9Qwoj8UMKI/1DCiP9Qwoj9UMOJkjluCnk4aAD4OGgA/zhoAP84aAD/OGgA/zhoAP84aAD/OGgA/zho
+        ALw4aAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFDCiBJQwojDUMKI/1DCiN1Qwoi7UMKIzlDC
+        iO1Qwoj8UMKI/1DCiP9Qwoj/UMKI/lDDip88dxliOGcA6ThoAP84aAD/OGgA/zhoAP84aAD/OGgA/zho
+        AP84aAD/OGgAvDhoAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABQwogAUMKIUlDCiPRQwoi8UMKIuFDC
+        iO1Qwoj/UMKI/1DCiP9Qwoj/UMKI/1DCiPhQw4qWPHkbXzhnAOA4aAD/OGgA/zhoAP84aAD/OGgA/zho
+        AP84aAD/OGgA/zhoAP84aAC8OGgACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFDCiAFQwoiLUMKItFDC
+        iMZQwoj9UMKI/1DCiP9Qwoj/UMKI/1DCiP9Qw4raT76CcTpvDW44ZwDmOGgA/zhoAP84aAD/OGgA/zho
+        AP84aAD/OGgA/zhoAP84aAD/OGgA/zhoALw4aAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUMKIBlDC
+        iHJQwojIUMKI/1DCiP9Qwoj/UMKI/VDCiPBQwojLUMOJgEWYSko4ZwCYOGgA9ThoAP84aAD/OGgA/zho
+        AP84aAD/OGgA/zhoAP84aAD/OGgA/zhoAP84aAD/OGgAtzhoAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AABQwogBUMKIMlDCiIVQwoiIUMKIg1DCiHRQwohaUMKINlDCiBI3ZAAhOGcAxjhoAP84aAD/OGgA/zho
+        AP84aAD/OGgA/zhoAMw4aACROGgAkThoAJE4aACROGgAkThoAI84aABIOGgAAQAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAFDCiABQwogAUMKIAFDCiABQwogAUMKIAFDCiABQwogAUMKIADhoAG84aAD/OGgA/zho
+        AP84aAD/OGgA/zhoAP84aAD/OGgAhzhoAAA4aAAAOGgAADhoAAA4aAAAOGgAADhoAAA4aAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAFDCiABQwogAUMKIAFDCiABQwogAAAAAAAAAAAAAAAAAOGgAhDho
+        AP84aAD/OGgA/zhoAP84aAD/OGgA/zhoAP84aACIOGgAADhoAAA4aAAAOGgAADhoAAA4aAAAOGgAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAA4aACEOGgA/zhoAP84aAD/OGgA/zhoAP84aAD/OGgA/zhoAIgAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAADhoAIQ4aAD/OGgA/zhoAP84aAD/OGgA/zhoAP84aAD/OGgAiAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAOGgAhDhoAP84aAD/OGgA/zhoAP84aAD/OGgA/zhoAP84aACIAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4aACEOGgA/zhoAP84aAD/OGgA/zhoAP84aAD/OGgA/zho
+        AIgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADhoAGA4aAD1OGgA/DhoAPw4aAD8OGgA/Dho
+        APw4aAD2OGgAYwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAaaBdIQAA
+        AAAAAAAAAAAAAAAAAAD/+Af///AD///wA///8+P///Pj///z4///88f///AEP/8AAAf+AAAH+AAAB/gA
+        AAfwAAAH8AAAB+AAAAfgAAAH4AAAB//wB///8Af///AH///wB///8Af///AH///wB/8=
+</value>
+  </data>
+</root>
